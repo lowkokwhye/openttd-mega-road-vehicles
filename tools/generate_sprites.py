@@ -50,3 +50,14 @@ for i,(x,y,w,h) in enumerate(goods_views):
     goods_sheet.paste(original.crop((x,y,x+w,y+h)),(i*32,0))
 goods_sheet.save(out/"megagoods_opengfx.png")
 print("Generated original OpenGFX goods truck sprites")
+
+# OpenGFX second-generation steel flatbed: spr3164 / spr3212.
+flatbeds = Image.open(BytesIO(urlopen("https://raw.githubusercontent.com/OpenTTD/OpenGFX/master/sprites/png/roadvehicles/flatbeds.png", timeout=45).read()))
+if flatbeds.mode != "P":
+    raise RuntimeError("Expected indexed OpenGFX flatbeds")
+for name, y in [("empty", 222), ("full", 286)]:
+    steel = Image.new("P", (256, 20), 0)
+    steel.putpalette(flatbeds.getpalette())
+    for i, (x,w,h) in enumerate(zip([0,16,48,96,128,144,176,224],[8,20,28,20,8,20,28,20],[18,16,12,16,18,16,12,16])):
+        steel.paste(flatbeds.crop((x,y,x+w,y+h)), (i*32,0))
+    steel.save(out / f"megasteel_{name}_opengfx.png")
