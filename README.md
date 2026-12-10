@@ -27,8 +27,12 @@ python -m pip install nml Pillow
 sh build.sh
 ```
 
-GitHub Actions builds `mega_road_vehicles_v0.1.0.grf` automatically on push and publishes an artifact.
+GitHub Actions builds `mega_road_vehicles_v0.2.0.grf` automatically on push and publishes an artifact.
 
 ## Future expansion
 
 The project is designed to add further buses and cargo-specific road vehicles without changing the GRF name or repository identity.
+
+## v0.2.0 — MegaSteel
+
+Adds vehicle ID 3, 5,000 tonnes steel (STEL), same operating properties and callbacks as MegaGoods. Original OpenGFX second-generation steel flatbed empty/loaded sprites (spr3164/spr3212). GRF version 3, same GRFID and existing IDs. In-game compatibility and displayed performance require testing.
