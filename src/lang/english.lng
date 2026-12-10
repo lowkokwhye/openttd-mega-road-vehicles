@@ -1,6 +1,8 @@
 ##grflangid 0x01
 STR_GRF_NAME : Mega Road Vehicles
-STR_GRF_DESC : High-capacity road vehicles, including MegaBus, MegaValuables and MegaGoods
+STR_GRF_DESC : High-capacity road vehicles, including MegaBus, MegaValuables MegaGoods and MegaSteel
 STR_MEGABUS : MegaBus
 STR_MEGAVALUABLES : MegaValuables
 STR_MEGAGOODS : MegaGoods
+
+STR_MEGASTEEL : MegaSteel
